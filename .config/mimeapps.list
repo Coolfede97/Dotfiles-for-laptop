@@ -1,0 +1,5 @@
+[Default Applications]
+text/plain=dev.zed.Zed.desktop
+
+[Added Associations]
+text/plain=dev.zed.Zed.desktop;

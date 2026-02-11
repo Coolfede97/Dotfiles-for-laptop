@@ -1,0 +1,33 @@
+* {
+    border: none;
+    font-family: JetBrainsMono Nerd Font;
+    font-weight: bold;
+    font-size: 14px;
+    min-height: 0;
+}
+
+#cpu,
+#memory {
+    padding: 0 5px;
+    margin: 0 6px;
+}
+
+window#waybar {
+    background: rgba(3, 3, 3, 1);
+    color: #ffffff;
+}
+
+#workspaces button {
+    background: transparent;
+    color: #ffffff;
+    opacity: 1;
+    margin: 0px 2px;
+    padding: 1px 3px;
+}
+
+#workspaces button.active {
+	border: 1px solid #ffffff;
+	border-radius: 4px;
+	padding: 1px 4px;
+}
+

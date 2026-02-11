@@ -1,0 +1,9 @@
+2026/02/10-20:53:53.426 615 Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/10-20:53:53.426 615 Recovering log #837
+2026/02/10-20:53:53.430 615 Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000837.log 
+2026/02/10-20:53:53.983 617 Compacting 1@1 + 1@2 files
+2026/02/10-20:53:53.991 617 Generated table #840@1: 4860 keys, 169783 bytes
+2026/02/10-20:53:53.991 617 Compacted 1@1 + 1@2 files => 169783 bytes
+2026/02/10-20:53:53.993 617 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/10-20:53:53.993 617 Delete type=2 #838
+2026/02/10-20:53:53.993 617 Delete type=2 #835

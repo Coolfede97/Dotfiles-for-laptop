@@ -1,0 +1,15 @@
+2026/02/11-14:20:22.132 8c8 Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/eimadpbcbfnmbkopoojfekhnkhdbieeh/MANIFEST-000001
+2026/02/11-14:20:22.138 8c8 Recovering log #55
+2026/02/11-14:20:22.171 8c8 Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/eimadpbcbfnmbkopoojfekhnkhdbieeh/000055.log 
+2026/02/11-14:51:58.775 8dc Level-0 table #59: started
+2026/02/11-14:51:58.789 8dc Level-0 table #59: 2071573 bytes OK
+2026/02/11-14:51:58.792 8dc Delete type=0 #55
+2026/02/11-14:51:58.793 8dc Compacting 4@0 + 1@1 files
+2026/02/11-14:51:58.801 8dc Generated table #60@0: 3 keys, 4589 bytes
+2026/02/11-14:51:58.801 8dc Compacted 4@0 + 1@1 files => 4589 bytes
+2026/02/11-14:51:58.802 8dc compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/11-14:51:58.803 8dc Delete type=2 #56
+2026/02/11-14:51:58.803 8dc Delete type=2 #50
+2026/02/11-14:51:58.803 8dc Delete type=2 #59
+2026/02/11-14:51:58.803 8dc Delete type=2 #53
+2026/02/11-14:51:58.803 8dc Delete type=2 #47

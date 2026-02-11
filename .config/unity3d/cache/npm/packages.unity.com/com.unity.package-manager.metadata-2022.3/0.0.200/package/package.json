@@ -1,0 +1,15 @@
+{
+  "type": "metadata",
+  "name": "com.unity.package-manager.metadata-2022.3",
+  "version": "0.0.200",
+  "description": "Contains metadata used by the 2022.3 Unity Editor.",
+  "dependencies": {},
+  "dist": {
+    "shasum": "1c72bc9e09110d599f74832e6076b6d42c86336b",
+    "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.200.tgz"
+  },
+  "_time": "2026-01-07T07:36:12.700Z",
+  "entitlementsInfo": {
+    "licenseType": "public"
+  }
+}

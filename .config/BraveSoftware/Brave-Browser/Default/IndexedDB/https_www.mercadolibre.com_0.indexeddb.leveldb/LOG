@@ -1,0 +1,6 @@
+2025/12/16-13:46:16.594 548 Creating DB /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.mercadolibre.com_0.indexeddb.leveldb since it was missing.
+2025/12/16-13:46:16.598 548 Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.mercadolibre.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/16-13:46:29.897 54a Level-0 table #5: started
+2025/12/16-13:46:29.899 54a Level-0 table #5: 1689 bytes OK
+2025/12/16-13:46:29.901 54a Delete type=0 #3
+2025/12/16-13:46:29.901 54a Manual compaction at level-0 from (begin) .. (end); will stop at (end)

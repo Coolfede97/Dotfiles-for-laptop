@@ -1,0 +1,21 @@
+window {
+	width: 120px;
+	font-size: 20px;
+	font-family: "Roboto Mono Medium";
+	color: rgba(230, 230, 230, 0.9);
+	background-color: rgba(25, 25, 25, 0.9);
+}
+
+#entry:selected{
+	background-color: rgba(110,110,110,0.9);
+}
+
+#input {
+	color: rgba(230, 230, 230, 0.9);
+	background-color: rgba(15, 15, 15, 0.9);
+}
+
+image {
+margin-right: .75em;
+margin-left: .25em;
+}

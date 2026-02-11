@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><root xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <PackageAccessControlList Expiration="2026-02-13T01:03:05.327Z" Id="Terms" Revision="51" Version="1.0">
+        <LicensedPackages>
+            <Package Id=""/>
+            <Package Id="com.unity.digital-twins.actor-system"/>
+            <Package Id="com.unity.digital-twins.annotation"/>
+            <Package Id="com.unity.digital-twins.common"/>
+            <Package Id="com.unity.digital-twins.data-streaming"/>
+            <Package Id="com.unity.digital-twins.deep-linking"/>
+            <Package Id="com.unity.digital-twins.identity"/>
+            <Package Id="com.unity.digital-twins.live.client"/>
+            <Package Id="com.unity.digital-twins.live.sdk"/>
+            <Package Id="com.unity.digital-twins.live.sdk.tools"/>
+            <Package Id="com.unity.digital-twins.live.ui"/>
+            <Package Id="com.unity.digital-twins.presence"/>
+            <Package Id="com.unity.digital-twins.storage"/>
+            <Package Id="com.unity.embedded.android-automotive"/>
+            <Package Id="com.unity.embedded.dbus"/>
+            <Package Id="com.unity.formats.axf"/>
+            <Package Id="com.unity.hmi.unity-hmi-template"/>
+            <Package Id="com.unity.industrial.forma"/>
+            <Package Id="com.unity.industrial.forma.configit.ace"/>
+            <Package Id="com.unity.industrial.forma.importers.csv"/>
+            <Package Id="com.unity.industrial.ict"/>
+            <Package Id="com.unity.industrial.ict.tools"/>
+            <Package Id="com.unity.industrial.product.aviera"/>
+            <Package Id="com.unity.industrial.renderstudio"/>
+            <Package Id="com.unity.industrial.renderstudio.pro"/>
+            <Package Id="com.unity.industrial.skybox"/>
+            <Package Id="com.unity.industrial.stages.ar"/>
+            <Package Id="com.unity.industrial.stages.basicwhite"/>
+            <Package Id="com.unity.industrial.stages.futuristicasia"/>
+            <Package Id="com.unity.industrial.stages.industrialshowroom"/>
+            <Package Id="com.unity.industrial.stages.luxuryshowroom"/>
+            <Package Id="com.unity.industrial.stages.photostudio"/>
+            <Package Id="com.unity.industrial.stages.saltlake"/>
+            <Package Id="com.unity.industrial.xtex"/>
+            <Package Id="com.unity.industry.toolkit"/>
+            <Package Id="com.unity.platformtoolkit.gamekit"/>
+            <Package Id="com.unity.platformtoolkit.gdk"/>
+            <Package Id="com.unity.platformtoolkit.playgamesservices"/>
+            <Package Id="com.unity.platformtoolkit.steam"/>
+            <Package Id="com.unity.sensorsdk"/>
+            <Package Id="com.unity.systemgraph"/>
+        </LicensedPackages>
+    </PackageAccessControlList>
+    <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <SignedInfo>
+            <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments"/>
+            <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+            <Reference URI="#Terms">
+                <Transforms>
+                    <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+                </Transforms>
+                <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+                <DigestValue>2pcREcKOVyHZyJCssExu+qboVy9miAwma+3Te/tS3oo=</DigestValue>
+            </Reference>
+        </SignedInfo>
+        <SignatureValue>YiX7HQReGXnuhNyXWUcPvfMQ4X3I0kBl1fNssjdg+g8zjrYeYTR7Zihf6i8JgLjMNhWPsgN6gFFp&#13;
+f4h3IZRtov797J871IxO525aeTvtnX+GPHGxdDF12mLdR0FvwRjNU042uj8HDtynxw9Fr0a5Wm2f&#13;
+86l7WIE570PxAJOKZmZw44D0cB7Zb/xmhR6eXJ+B4nB8GaY02N5MEiRcsek/JpLuvR6vkhM91pQN&#13;
+VhPImMlEjEdQI2aXwtIyo5SvhMdncyeX+9tfUErpe+b+IMasrvhy4HNBmjDepb8Hr5GO1tgpM9BN&#13;
+pfJassLcodRNLffp0VQ0wvD0h5MVkM1yueOc5A==</SignatureValue>
+    </Signature>
+</root>

@@ -1,0 +1,8 @@
+2026/02/10-21:00:15.493 c93 Reusing MANIFEST /home/coolfede97/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2026/02/10-21:00:15.518 c93 Recovering log #3337
+2026/02/10-21:00:15.652 c93 Level-0 table #3342: started
+2026/02/10-21:00:15.689 c93 Level-0 table #3342: 4404626 bytes OK
+2026/02/10-21:00:15.695 c93 Delete type=0 #3337
+2026/02/10-21:11:29.503 c94 Level-0 table #3345: started
+2026/02/10-21:11:29.539 c94 Level-0 table #3345: 4415812 bytes OK
+2026/02/10-21:11:29.543 c94 Delete type=0 #3343

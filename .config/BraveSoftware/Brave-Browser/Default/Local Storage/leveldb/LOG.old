@@ -1,0 +1,6 @@
+2026/02/10-20:53:50.621 5 Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2026/02/10-20:53:50.630 5 Recovering log #1798
+2026/02/10-20:53:50.632 5 Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/001798.log 
+2026/02/10-21:24:05.847 7 Level-0 table #1802: started
+2026/02/10-21:24:05.850 7 Level-0 table #1802: 39605 bytes OK
+2026/02/10-21:24:05.853 7 Delete type=0 #1798

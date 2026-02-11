@@ -1,0 +1,8 @@
+
+[pipewire]
+volume_left=100
+volume_right=100
+
+[qtui]
+player_height=743
+player_width=681

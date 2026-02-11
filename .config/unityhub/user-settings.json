@@ -1,0 +1,10 @@
+{
+	"download": {
+		"maxConcurrentDownloads": 2
+	},
+	"activeOrganizationId": "all",
+	"minimizeToTray": true,
+	"projects": {
+		"showProductNames": false
+	}
+}

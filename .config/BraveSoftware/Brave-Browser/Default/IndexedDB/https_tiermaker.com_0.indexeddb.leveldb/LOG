@@ -1,0 +1,6 @@
+2026/02/11-14:45:55.134 8ca Creating DB /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_tiermaker.com_0.indexeddb.leveldb since it was missing.
+2026/02/11-14:45:55.138 8ca Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_tiermaker.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/11-14:46:29.259 8ca Level-0 table #5: started
+2026/02/11-14:46:29.261 8ca Level-0 table #5: 3175 bytes OK
+2026/02/11-14:46:29.263 8ca Delete type=0 #3
+2026/02/11-14:46:29.263 8ca Manual compaction at level-0 from (begin) .. (end); will stop at (end)

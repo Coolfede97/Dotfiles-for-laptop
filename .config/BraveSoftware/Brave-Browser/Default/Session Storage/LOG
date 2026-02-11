@@ -1,0 +1,15 @@
+2026/02/11-14:20:21.987 5 Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/Session Storage/MANIFEST-000001
+2026/02/11-14:20:21.994 5 Recovering log #811
+2026/02/11-14:20:21.996 5 Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/Session Storage/000811.log 
+2026/02/11-14:50:39.870 7 Level-0 table #815: started
+2026/02/11-14:50:39.879 7 Level-0 table #815: 41516 bytes OK
+2026/02/11-14:50:39.881 7 Delete type=0 #811
+2026/02/11-14:50:39.881 7 Compacting 4@0 + 1@1 files
+2026/02/11-14:50:39.888 7 Generated table #816@0: 60 keys, 40685 bytes
+2026/02/11-14:50:39.888 7 Compacted 4@0 + 1@1 files => 40685 bytes
+2026/02/11-14:50:39.890 7 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/02/11-14:50:39.891 7 Delete type=2 #812
+2026/02/11-14:50:39.891 7 Delete type=2 #806
+2026/02/11-14:50:39.891 7 Delete type=2 #809
+2026/02/11-14:50:39.891 7 Delete type=2 #815
+2026/02/11-14:50:39.891 7 Delete type=2 #804

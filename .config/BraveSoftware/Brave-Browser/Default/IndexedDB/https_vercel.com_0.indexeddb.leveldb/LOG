@@ -1,0 +1,7 @@
+2026/02/09-01:12:11.798 2a35 Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_vercel.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/09-01:12:11.798 2a35 Recovering log #3
+2026/02/09-01:12:11.798 2a35 Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_vercel.com_0.indexeddb.leveldb/000003.log 
+2026/02/09-01:12:11.803 2a4a Level-0 table #5: started
+2026/02/09-01:12:11.806 2a4a Level-0 table #5: 5853 bytes OK
+2026/02/09-01:12:11.808 2a4a Delete type=0 #3
+2026/02/09-01:12:11.808 2a35 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

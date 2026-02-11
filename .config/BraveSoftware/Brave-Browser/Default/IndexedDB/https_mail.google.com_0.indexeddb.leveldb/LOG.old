@@ -1,0 +1,6 @@
+2026/01/07-00:37:01.107 aa6 Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/07-00:37:01.107 aa6 Recovering log #49
+2026/01/07-00:37:01.113 aa6 Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000049.log 
+2026/01/07-00:37:18.298 aa8 Level-0 table #54: started
+2026/01/07-00:37:18.322 aa8 Level-0 table #54: 3166350 bytes OK
+2026/01/07-00:37:18.327 aa8 Delete type=0 #49

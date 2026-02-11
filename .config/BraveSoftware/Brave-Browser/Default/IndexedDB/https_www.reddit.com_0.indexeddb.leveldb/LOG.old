@@ -1,0 +1,15 @@
+2026/02/09-15:46:43.782 60d Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.reddit.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/09-15:46:43.783 60d Recovering log #19
+2026/02/09-15:46:43.783 60d Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.reddit.com_0.indexeddb.leveldb/000019.log 
+2026/02/09-15:49:22.273 60f Level-0 table #24: started
+2026/02/09-15:49:22.277 60f Level-0 table #24: 61730 bytes OK
+2026/02/09-15:49:22.280 60f Delete type=0 #19
+2026/02/09-15:49:22.280 60f Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/02/09-15:49:22.280 60f Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x03\x02\x04\x01\x01\x01\x00-' @ 3642 : 1
+2026/02/09-15:49:22.280 60f Compacting 1@1 + 1@2 files
+2026/02/09-15:49:22.283 60f Generated table #25@1: 102 keys, 4534 bytes
+2026/02/09-15:49:22.283 60f Compacted 1@1 + 1@2 files => 4534 bytes
+2026/02/09-15:49:22.285 60f compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/09-15:49:22.285 60f Delete type=2 #21
+2026/02/09-15:49:22.285 60f Delete type=2 #24
+2026/02/09-15:49:22.285 60f Manual compaction at level-1 from '\x00\x02\x03\x02\x04\x01\x01\x01\x00-' @ 3642 : 1 .. (end); will stop at (end)

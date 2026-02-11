@@ -1,0 +1,18 @@
+2026/02/03-23:59:55.862 601 Creating DB /home/coolfede97/.config/discord/WebStorage/4/IndexedDB/indexeddb.leveldb since it was missing.
+2026/02/03-23:59:55.868 601 Reusing MANIFEST /home/coolfede97/.config/discord/WebStorage/4/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/02/03-23:59:55.873 627 Level-0 table #5: started
+2026/02/03-23:59:55.876 627 Level-0 table #5: 713 bytes OK
+2026/02/03-23:59:55.879 627 Delete type=0 #3
+2026/02/03-23:59:55.879 601 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/02/04-00:38:08.559 602 Level-0 table #7: started
+2026/02/04-00:38:08.561 602 Level-0 table #7: 2011 bytes OK
+2026/02/04-00:38:08.562 602 Delete type=0 #4
+2026/02/04-00:38:08.563 602 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/02/04-00:38:08.563 602 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x00\x00\xc8\x05\x00q\x00u\x00e\x00u\x00e' @ 103 : 1
+2026/02/04-00:38:08.563 602 Compacting 1@1 + 1@2 files
+2026/02/04-00:38:08.564 602 Generated table #8@1: 33 keys, 903 bytes
+2026/02/04-00:38:08.564 602 Compacted 1@1 + 1@2 files => 903 bytes
+2026/02/04-00:38:08.566 602 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/04-00:38:08.566 602 Delete type=2 #7
+2026/02/04-00:38:08.566 602 Delete type=2 #5
+2026/02/04-00:38:08.566 602 Manual compaction at level-1 from '\x00\x03\x00\x00\xc8\x05\x00q\x00u\x00e\x00u\x00e' @ 103 : 1 .. (end); will stop at (end)

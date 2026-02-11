@@ -1,0 +1,20 @@
+2026/02/11-14:20:06.085 618 Reusing MANIFEST /home/coolfede97/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2026/02/11-14:20:06.108 618 Recovering log #3344
+2026/02/11-14:20:06.110 618 Reusing old log /home/coolfede97/.config/discord/Local Storage/leveldb/003344.log 
+2026/02/11-14:21:06.119 619 Level-0 table #3348: started
+2026/02/11-14:21:06.121 619 Level-0 table #3348: 75411 bytes OK
+2026/02/11-14:21:06.123 619 Delete type=0 #3344
+2026/02/11-14:31:21.660 619 Level-0 table #3350: started
+2026/02/11-14:31:21.698 619 Level-0 table #3350: 4392339 bytes OK
+2026/02/11-14:31:21.701 619 Delete type=0 #3347
+2026/02/11-14:31:21.703 619 Compacting 4@0 + 2@1 files
+2026/02/11-14:31:21.773 619 Generated table #3351@0: 41 keys, 4375649 bytes
+2026/02/11-14:31:21.783 619 Generated table #3352@0: 149 keys, 1188459 bytes
+2026/02/11-14:31:21.784 619 Compacted 4@0 + 2@1 files => 5564108 bytes
+2026/02/11-14:31:21.785 619 compacted to: files[ 0 2 1 0 0 0 0 ]
+2026/02/11-14:31:21.786 619 Delete type=2 #3340
+2026/02/11-14:31:21.786 619 Delete type=2 #3348
+2026/02/11-14:31:21.786 619 Delete type=2 #3342
+2026/02/11-14:31:21.786 619 Delete type=2 #3345
+2026/02/11-14:31:21.786 619 Delete type=2 #3350
+2026/02/11-14:31:21.786 619 Delete type=2 #3339

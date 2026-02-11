@@ -1,0 +1,15 @@
+2026/01/15-02:07:05.105 30fd Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.fandom.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/15-02:07:05.105 30fd Recovering log #11
+2026/01/15-02:07:05.105 30fd Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.fandom.com_0.indexeddb.leveldb/000011.log 
+2026/01/15-02:24:52.059 30ff Level-0 table #16: started
+2026/01/15-02:24:52.060 30ff Level-0 table #16: 2480 bytes OK
+2026/01/15-02:24:52.062 30ff Delete type=0 #11
+2026/01/15-02:24:52.062 30ff Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/01/15-02:24:52.062 30ff Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x01\x02\x01\x1b\x002\x002\x009\x004\x004\x006\x001\x00_\x002\x005\x002\x003\x006\x00_\x001\x007\x006\x007\x003\x007\x007\x000\x002\x007\x001\x009\x009' @ 211 : 1
+2026/01/15-02:24:52.062 30ff Compacting 1@1 + 1@2 files
+2026/01/15-02:24:52.064 30ff Generated table #17@1: 65 keys, 5132 bytes
+2026/01/15-02:24:52.064 30ff Compacted 1@1 + 1@2 files => 5132 bytes
+2026/01/15-02:24:52.066 30ff compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/01/15-02:24:52.066 30ff Delete type=2 #13
+2026/01/15-02:24:52.066 30ff Delete type=2 #16
+2026/01/15-02:24:52.066 30ff Manual compaction at level-1 from '\x00\x01\x01\x02\x01\x1b\x002\x002\x009\x004\x004\x006\x001\x00_\x002\x005\x002\x003\x006\x00_\x001\x007\x006\x007\x003\x007\x007\x000\x002\x007\x001\x009\x009' @ 211 : 1 .. (end); will stop at (end)

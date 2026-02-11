@@ -1,0 +1,32 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+	"hard_tabs": true,
+	"auto_indent": true,
+	"show_edit_predictions": false,
+	"show_completions_on_input": true,
+	"vim_mode": false,
+	"agent": {
+		"default_profile": "ask",
+		"default_model": {
+			"provider": "copilot_chat",
+			"model": "claude-sonnet-4.5",
+		},
+		"model_parameters": [],
+	},
+	"icon_theme": "Zed (Default)",
+	"ui_font_size": 16,
+	"buffer_font_size": 15,
+	"theme": {
+		"mode": "dark",
+		"light": "One Light",
+		"dark": "Ayu Dark",
+	},
+	"file_scan_exclusions": ["**/.git", "**/vendor"],
+}

@@ -1,0 +1,7 @@
+2026/01/16-02:21:14.927 208e Reusing MANIFEST /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_minecraft.fandom.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/16-02:21:14.927 208e Recovering log #3
+2026/01/16-02:21:14.928 208e Reusing old log /home/coolfede97/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_minecraft.fandom.com_0.indexeddb.leveldb/000003.log 
+2026/01/16-02:26:34.848 2090 Level-0 table #5: started
+2026/01/16-02:26:34.851 2090 Level-0 table #5: 67253 bytes OK
+2026/01/16-02:26:34.854 2090 Delete type=0 #3
+2026/01/16-02:26:34.854 2090 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
